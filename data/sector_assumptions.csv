@@ -1,0 +1,6 @@
+sector,initial_cash_inr,monthly_revenue_inr,fixed_monthly_opex_inr,gross_margin_pct,monthly_revenue_growth_pct,revenue_growth_volatility_pct,monthly_opex_growth_pct,opex_growth_volatility_pct,monthly_capex_inr,project_cost_inr,cost_overrun_probability_pct,cost_overrun_severity_pct,collection_delay_days
+Robotics & Hardware,28000000,2400000,2000000,38,3.2,9,0.7,2,350000,4000000,30,25,45
+Industrial IoT,18000000,1800000,1300000,52,4.5,7,0.8,1.8,180000,1800000,22,18,50
+Engineering Services,10000000,3000000,2400000,30,2.5,5,0.7,1.5,80000,500000,12,12,60
+Deep-tech SaaS,20000000,1600000,2300000,75,6,12,1.5,2.8,100000,1200000,15,20,35
+Clean-tech & Energy,35000000,2100000,2500000,45,3.5,10,1,2.2,450000,5000000,35,30,75
